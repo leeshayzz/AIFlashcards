@@ -1,0 +1,6 @@
+spacy
+pytest
+streamlit
+pandas
+fuzzywuzzy
+python-Levenshtein  
